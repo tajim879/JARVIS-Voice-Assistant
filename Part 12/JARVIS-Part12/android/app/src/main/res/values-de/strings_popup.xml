@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="popup_copy">Kopieren</string>
-    <string name="popup_share">Teilen</string>
-    <string name="popup_close">Schließen</string>
-    <string name="popup_sources">QUELLEN</string>
-    <string name="popup_copied">Kopiert</string>
-</resources>

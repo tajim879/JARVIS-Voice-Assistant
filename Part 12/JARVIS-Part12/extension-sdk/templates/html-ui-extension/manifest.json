@@ -1,6 +1,0 @@
-{"formatVersion":1,"id":"com.jarvis.examples.notes-ui","name":"Quick Notes","version":"1.0.0",
- "description":"A tiny HTML/CSS/JS notes pad that keeps its notes in the extension's private storage.",
- "author":"JARVIS examples","minJarvisVersion":"12.0.0","platforms":["android","windows","linux","macos"],"category":"productivity",
- "entry":{"runtime":"html-ui","file":"ui/index.html"},
- "permissions":[{"id":"memory.read","reason":"Loads your saved notes"},{"id":"memory.write","reason":"Saves your notes"}],
- "voiceCommands":["open my notes","quick notes"]}
