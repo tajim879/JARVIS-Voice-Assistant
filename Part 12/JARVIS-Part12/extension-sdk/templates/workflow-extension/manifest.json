@@ -1,0 +1,6 @@
+{"formatVersion":1,"id":"com.jarvis.examples.daily-brief","name":"Daily Brief","version":"1.0.0",
+ "description":"JSON workflow: asks the AI for a short motivational brief and notifies you.",
+ "author":"JARVIS examples","minJarvisVersion":"12.0.0","platforms":["android","windows","linux","macos"],"category":"automation",
+ "entry":{"runtime":"workflow","file":"workflows/brief.json"},
+ "permissions":[{"id":"ai.ask","reason":"Writes the brief with your configured AI provider"},{"id":"notification.send","reason":"Shows you the brief"}],
+ "voiceCommands":["daily brief"]}

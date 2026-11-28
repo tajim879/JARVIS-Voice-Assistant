@@ -1,0 +1,10 @@
+# JARVIS Part 12 - Python parts only (desktop app, shared logic, JSR tooling). The Android app is built with Gradle, not pip.
+# Python 3.9+ (all tests were run on Python 3.12 only).
+cryptography>=42      # TLS certificate, package signatures, encrypted secrets/backups, device pairing, FCM
+numpy>=1.24           # Voice Lab signal analysis
+# Optional (features degrade with a clear message when missing):
+#   Node.js 20+        JavaScript extension runtime (js-sandbox)
+#   ffmpeg             decoding MP3/M4A/AAC/FLAC/OGG in Voice Lab (WAV works without it)
+#   espeak-ng          speech output on Linux (macOS 'say' and Windows SAPI are built in)
+#   keyring            OS keyring for API keys (otherwise: passphrase-encrypted file or environment variables)
+#   pyinstaller        building the Windows .exe

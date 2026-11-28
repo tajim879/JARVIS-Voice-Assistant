@@ -1,0 +1,4 @@
+# Runtime: only needed to create the TLS certificate the first time (OpenSSL CLI is the fallback).
+cryptography>=42
+# Build only (Windows .exe):
+# pyinstaller>=6

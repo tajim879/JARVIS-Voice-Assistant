@@ -1,0 +1,6 @@
+{"formatVersion":1,"id":"com.jarvis.examples.wikipedia","name":"Wikipedia Summary","version":"1.0.0",
+ "description":"Gives the assistant a tool that fetches a short Wikipedia summary (Part 11 plugin model).",
+ "author":"JARVIS examples","minJarvisVersion":"12.0.0","platforms":["android","windows","linux","macos"],"category":"utilities",
+ "entry":{"runtime":"declarative-http","file":"tools.json"},
+ "permissions":[{"id":"network.http","reason":"Downloads the summary from en.wikipedia.org"}],"network":{"hosts":["en.wikipedia.org"]},
+ "tools":[{"name":"wikipedia_summary","description":"Short Wikipedia summary of a topic","parameters":{"title":{"type":"string","description":"Article title, e.g. Albert_Einstein"}},"required":["title"]}]}

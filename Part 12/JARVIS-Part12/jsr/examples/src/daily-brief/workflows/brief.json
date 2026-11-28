@@ -1,0 +1,4 @@
+{"id":"daily-brief","name":"Daily brief","trigger":{"type":"manual"},"variables":{"topic":"focus"},
+ "steps":[{"id":"ask","type":"ai","prompt":"Write a two sentence motivational brief about {{topic}}.","save_as":"brief"},
+          {"type":"if","condition":"brief != ''","then":[{"type":"notify","title":"Your daily brief","body":"{{brief}}"}],
+           "else":[{"type":"log","message":"AI returned nothing"}]}]}

@@ -1,0 +1,9 @@
+{"formatVersion":1,"id":"com.jarvis.examples.hello-js","name":"Hello JS","version":"1.0.0",
+ "description":"Minimal JavaScript extension: greets you, remembers a counter and sends a notification.",
+ "author":"JARVIS examples","minJarvisVersion":"12.0.0","platforms":["android","windows","linux","macos"],"category":"developer",
+ "entry":{"runtime":"js-sandbox","file":"scripts/main.js"},
+ "permissions":[{"id":"notification.send","reason":"Shows you the greeting as a notification"},
+                {"id":"memory.read","reason":"Reads how many times it greeted you"},
+                {"id":"memory.write","reason":"Saves the greeting counter"}],
+ "tools":[{"name":"greet","description":"Greets a person by name and counts greetings","parameters":{"name":{"type":"string","description":"Person to greet"}},"required":["name"]}],
+ "voiceCommands":["hello extension"],"hooks":{"onLaunch":"onLaunch"}}
