@@ -2,7 +2,7 @@
 
 🇬🇧 **English** | 🇧🇩 [বাংলা](#-বাংলা)
 
-A **fully free** Android voice assistant built with Kotlin and Google Gemini Live, plus a Windows **PC Agent** (`.exe`) so your phone can work with your computer. This repository is a **playlist** of the project: 11 parts, from Part 1 to the final **Part 11**.
+A **fully free** Android voice assistant built with Kotlin and Google Gemini Live, plus a Windows **PC Agent** (`.exe`) so your phone can work with your computer. This repository is a **playlist** of the project: 13 parts, from Part 1 to the final **Part 13**.
 
 > ⬇️ **Download:** open the **Releases** page for the latest `JARVIS-v….apk` (Android 8.0+) and `JARVIS-PC-Agent.exe` (Windows). Or open **Actions** and download the newest build artifact.
 
@@ -19,7 +19,9 @@ A **fully free** Android voice assistant built with Kotlin and Google Gemini Liv
 | 8 | [Part 8](Part%208) | 1.9.0 | Currency tab, multilingual voice tools, 15 UI languages |
 | 9 | [Part 9](Part%209) | 1.10.0 | Web research popup, wake-word fixes, notes, notifications, navigation |
 | 10 | [Part 10](Part%2010) | 1.11.0 | Math tab, Jarvis Eyes (front camera), web search fix |
-| 11 | [Part 11](Part%2011) | 2.0.0 | ✅ **Final:** Pro Capabilities, soft female Trina, PC Agent `.exe` |
+| 11 | [Part 11](Part%2011) | 2.0.0 | Pro Capabilities, soft female Trina, PC Agent `.exe` |
+| 12 | [Part 12](Part%2012) | 3.0.0 | multi-AI (ChatGPT/Gemini/Claude/OpenRouter), ChatGPT-style chat with code blocks, redesigned Math, real-time markets, custom personas, stricter owner-voice lock, 6-digit PC Control, `.jva` plugins |
+| 13 | [Part 13](Part%2013) | 4.0.0 | ✅ **Final:** Call Assistant (question, favorites, "Now I am" + widget), voice-tuned personas, any-format plugins, math history, phone-style PC window |
 
 ### ✨ Features
 

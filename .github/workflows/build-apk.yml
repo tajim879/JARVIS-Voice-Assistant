@@ -1,11 +1,11 @@
-name: Build JARVIS APK (Part 12)
+name: Build JARVIS APK (Part 13)
 
 on:
   push:
     branches: [ main ]
     tags: [ "v*" ]
     paths:
-      - "Part 12/**"
+      - "Part 13/**"
       - ".github/workflows/build-apk.yml"
   workflow_dispatch:
 
@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: "Part 12"
+        working-directory: "Part 13"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -44,12 +44,12 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: JARVIS-Part11-debug-apk
-          path: "Part 12/JARVIS-*.apk"
+          path: "Part 13/JARVIS-*.apk"
           if-no-files-found: error
 
       - name: Publish GitHub Release (tag pushes only)
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: "Part 12/JARVIS-*.apk"
+          files: "Part 13/JARVIS-*.apk"
           generate_release_notes: true
