@@ -1,9 +1,0 @@
-{
- "jva": 1,
- "id": "snake_game",
- "name": "Snake",
- "category": "games",
- "description": "Classic snake game (offline). Swipe to steer.",
- "instructions": "If the user wants to play snake, tell them to open Settings > Plugins > Snake > Play.",
- "html": "<!DOCTYPE html><html><head><meta name=viewport content=\"width=device-width,initial-scale=1\"><style>\nbody{margin:0;background:#0f1115;color:#e8eaf0;font-family:sans-serif;text-align:center;touch-action:none}\ncanvas{background:#14171d;border-radius:12px;margin-top:12px;max-width:96vw}#s{font-size:18px;margin:8px}</style></head><body>\n<div id=s>Score 0 - swipe or use arrow keys</div><canvas id=c width=360 height=360></canvas>\n<script>\nconst c=document.getElementById('c'),x=c.getContext('2d'),N=18,Z=20;let sn,d,f,sc,t;\nfunction reset(){sn=[{x:9,y:9}];d={x:1,y:0};f={x:5,y:5};sc=0;document.getElementById('s').textContent='Score 0 - swipe or use arrow keys'}\nfunction step(){const h={x:(sn[0].x+d.x+N)%N,y:(sn[0].y+d.y+N)%N};\nif(sn.some(p=>p.x==h.x&&p.y==h.y)){reset();return}sn.unshift(h);\nif(h.x==f.x&&h.y==f.y){sc++;document.getElementById('s').textContent='Score '+sc;f={x:Math.random()*N|0,y:Math.random()*N|0}}else sn.pop();\nx.clearRect(0,0,360,360);x.fillStyle='#ff5c7a';x.fillRect(f.x*Z,f.y*Z,Z-2,Z-2);x.fillStyle='#4da3ff';sn.forEach(p=>x.fillRect(p.x*Z,p.y*Z,Z-2,Z-2))}\nfunction dir(a,b){if(a!=-d.x||b!=-d.y)d={x:a,y:b}}\naddEventListener('keydown',e=>{({ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]})[e.key]&&dir(...({ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]})[e.key])});\nlet sx,sy;addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY});\naddEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;\nMath.abs(dx)>Math.abs(dy)?dir(dx>0?1:-1,0):dir(0,dy>0?1:-1)});\nreset();setInterval(step,120);\n</script></body></html>"
-}
