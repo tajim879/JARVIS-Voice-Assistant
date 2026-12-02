@@ -1,0 +1,9 @@
+{
+ "jva": 1,
+ "id": "memory_match",
+ "name": "Memory Match",
+ "category": "games",
+ "description": "Find the 8 animal pairs (offline).",
+ "instructions": "The user can play Memory Match from Plugins.",
+ "html": "<!DOCTYPE html><html><head><meta name=viewport content=\"width=device-width,initial-scale=1\"><style>\nbody{margin:0;background:#0f1115;color:#e8eaf0;font-family:sans-serif;text-align:center}\n#g{display:grid;grid-template-columns:repeat(4,72px);gap:8px;justify-content:center;margin-top:14px}\n.c{height:72px;border-radius:12px;background:#222733;font-size:32px;display:flex;align-items:center;justify-content:center}\n#m{margin:14px;font-size:17px}button{padding:8px 20px;border:0;border-radius:18px;background:#4da3ff;color:#fff;font-size:15px}</style></head>\n<body><div id=m>Find all pairs</div><div id=g></div><br><button onclick=init()>New game</button>\n<script>\nconst E=['🐶','🐱','🦊','🐼','🐸','🦁','🐙','🦋'];let cards,open,lock,moves,found;\nfunction init(){cards=[...E,...E].sort(()=>Math.random()-.5);open=[];lock=false;moves=0;found=0;draw()}\nfunction draw(){g.innerHTML='';cards.forEach((v,i)=>{const d=document.createElement('div');d.className='c';d.textContent=(open.includes(i)||v===null)?(v||'✓'):'?';if(v===null)d.style.opacity=.3;d.onclick=()=>pick(i);g.appendChild(d)});m.textContent='Moves '+moves+'  Pairs '+found+'/8'}\nfunction pick(i){if(lock||open.includes(i)||cards[i]===null)return;open.push(i);draw();if(open.length==2){moves++;lock=true;const[a,b]=open;setTimeout(()=>{if(cards[a]==cards[b]){cards[a]=cards[b]=null;found++}open=[];lock=false;draw();if(found==8)m.textContent='You won in '+moves+' moves!'},650)}}\ninit()\n</script></body></html>"
+}

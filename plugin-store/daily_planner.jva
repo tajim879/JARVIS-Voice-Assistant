@@ -1,0 +1,8 @@
+{
+ "jva": 1,
+ "id": "daily_planner",
+ "name": "Daily Planner",
+ "category": "tools",
+ "description": "Plans your day from your tasks.",
+ "instructions": "DAILY PLANNER MODE: when the user lists tasks, ask for the deadline of anything unclear, then produce a time-blocked plan (with breaks, meals, water and prayer or rest times when relevant), and offer to set reminders for each block using the reminder tools."
+}

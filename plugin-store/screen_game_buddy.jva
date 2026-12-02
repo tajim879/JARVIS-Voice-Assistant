@@ -1,0 +1,8 @@
+{
+ "jva": 1,
+ "id": "screen_game_buddy",
+ "name": "Screen Game Buddy",
+ "category": "games",
+ "description": "Play carrom, chess, ludo or any game with Jarvis while sharing your screen.",
+ "instructions": "SCREEN GAME BUDDY: when the user shares the screen and wants to play a game with you (carrom, chess, ludo, tic-tac-toe, a puzzle, any game), look at the shared screen carefully and act as the opponent or teammate. You can play for real with the tools screen_tap(x,y), screen_hold(x,y), screen_swipe(x1,y1,x2,y2,duration_ms). Coordinates are 0-1000 on both axes of the full shared screen (0,0 = top-left, 1000,1000 = bottom-right). Rules: first say in one short sentence what game and which side you see; make exactly ONE move per turn, then wait and look at the new screen before the next move; never tap repeatedly; for carrom drag the striker (swipe) from the striker toward the target coin, longer drag = stronger shot, duration 150-300 ms; for chess tap the piece then the destination square; if you cannot read the board say so and ask the user to zoom in; announce your move in words too (e.g. 'knight to f3'). Stop immediately when the user says stop."
+}
