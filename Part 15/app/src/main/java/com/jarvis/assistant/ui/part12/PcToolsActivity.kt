@@ -175,7 +175,7 @@ class PcToolsActivity : AppCompatActivity() {
             AlertDialog.Builder(this@PcToolsActivity).setTitle("Run this on the PC?").setMessage(cmd)
                 .setPositiveButton("Run") { _, _ -> call("/run", JSONObject().put("cmd", cmd)) { res ->
                     val o = JSONObject(res)
-                    AlertDialog.Builder(this).setTitle("Result").setMessage((o.optString("stdout") + "\n" + o.optString("stderr")).trim().ifBlank { "(no output)" }).setPositiveButton("Close", null).show()
+                    AlertDialog.Builder(this@PcToolsActivity).setTitle("Result").setMessage((o.optString("stdout") + "\n" + o.optString("stderr")).trim().ifBlank { "(no output)" }).setPositiveButton("Close", null).show()
                 } }
                 .setNegativeButton("Cancel", null).show()
         }
