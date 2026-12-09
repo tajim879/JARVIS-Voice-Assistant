@@ -1175,7 +1175,7 @@
                             android:layout_gravity="center"
                             android:src="@drawable/ic_pro_bolt"
                             app:tint="?attr/themeAccent"
-                            android:contentDescription="Security & Backup" />
+                            android:contentDescription="Security &amp; Backup" />
                     </FrameLayout>
 
                     <LinearLayout
@@ -1188,7 +1188,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Security & Backup"
+                            android:text="Security &amp; Backup"
                             android:textColor="?attr/themeTextPrimary"
                             android:textSize="15sp"
                             android:fontFamily="sans-serif-medium"
