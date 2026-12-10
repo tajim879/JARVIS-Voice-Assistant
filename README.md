@@ -2,7 +2,7 @@
 
 🇬🇧 **English** | 🇧🇩 [বাংলা](#-বাংলা)
 
-A **fully free** Android voice assistant built with Kotlin and Google Gemini Live, plus a Windows **PC Agent** (`.exe`) so your phone can work with your computer. This repository is a **playlist** of the project: 15 parts, from Part 1 to the final **Part 15**.
+A **fully free** Android voice assistant built with Kotlin and Google Gemini Live, plus a Windows **PC Agent** (`.exe`) so your phone can work with your computer. This repository is a **playlist** of the project: 16 parts, from Part 1 to the final **Part 16**.
 
 > ⬇️ **Download:** open the **Releases** page for the latest `JARVIS-v….apk` (Android 8.0+) and `JARVIS-PC-Agent.exe` (Windows). Or open **Actions** and download the newest build artifact.
 
@@ -23,7 +23,8 @@ A **fully free** Android voice assistant built with Kotlin and Google Gemini Liv
 | 12 | [Part 12](Part%2012) | 3.0.0 | multi-AI (ChatGPT/Gemini/Claude/OpenRouter), ChatGPT-style chat with code blocks, redesigned Math, real-time markets, custom personas, stricter owner-voice lock, 6-digit PC Control, `.jva` plugins |
 | 13 | [Part 13](Part%2013) | 4.0.0 | Call Assistant (question, favorites, "Now I am" + widget), voice-tuned personas, any-format plugins, math history, phone-style PC window |
 | 14 | [Part 14](Part%2014) | 5.0.0 | Plugin Store, screen game buddy, fixed Call Assistant + diagnostics, Routines (silent times, reminders), Live Translator, PC Tools, persona speaks when no key |
-| 15 | [Part 15](Part%2015) | 6.0.0 | ✅ **Final:** animated welcome (name, persona, API), real-physics games (Carrom, Pool, Air Hockey), call screening + SMS mode, slash commands, deep thinking / research, PDF, plugin permissions + AI builder, app lock, backup, PC dashboard; see FEATURES.md |
+| 15 | [Part 15](Part%2015) | 6.0.0 | animated welcome (name, persona, API), real-physics games (Carrom, Pool, Air Hockey), call screening + SMS mode, slash commands, deep thinking / research, PDF, plugin permissions + AI builder, app lock, backup, PC dashboard; see FEATURES.md |
+| 16 | [Part 16](Part%2016) | 7.0.0 | ✅ **Final:** non-skippable welcome (name, persona, API, 3 owner voices), Call Assistant "Nothing" + forward, scheduled tasks Jarvis performs, stop / background / shutdown voice controls, Math tab merged into Chat |
 
 ### ✨ Features
 
