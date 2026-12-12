@@ -2,7 +2,7 @@
 
 🇬🇧 **English** | 🇧🇩 [বাংলা](#-বাংলা)
 
-A **fully free** Android voice assistant built with Kotlin and Google Gemini Live, plus a Windows **PC Agent** (`.exe`) so your phone can work with your computer. This repository is a **playlist** of the project: 17 parts, from Part 1 to the final **Part 17**.
+A **fully free** Android voice assistant built with Kotlin and Google Gemini Live, plus a Windows **PC Agent** (`.exe`) so your phone can work with your computer. This repository is a **playlist** of the project: 18 parts, from Part 1 to the final **Part 18**.
 
 > ⬇️ **Download:** open the **Releases** page for the latest `JARVIS-v….apk` (Android 8.0+) and `JARVIS-PC-Agent.exe` (Windows). Or open **Actions** and download the newest build artifact.
 
@@ -25,7 +25,8 @@ A **fully free** Android voice assistant built with Kotlin and Google Gemini Liv
 | 14 | [Part 14](Part%2014) | 5.0.0 | Plugin Store, screen game buddy, fixed Call Assistant + diagnostics, Routines (silent times, reminders), Live Translator, PC Tools, persona speaks when no key |
 | 15 | [Part 15](Part%2015) | 6.0.0 | animated welcome (name, persona, API), real-physics games (Carrom, Pool, Air Hockey), call screening + SMS mode, slash commands, deep thinking / research, PDF, plugin permissions + AI builder, app lock, backup, PC dashboard; see FEATURES.md |
 | 16 | [Part 16](Part%2016) | 7.0.0 | non-skippable welcome (name, persona, API, 3 owner voices), Call Assistant "Nothing" + forward, scheduled tasks Jarvis performs, stop / background / shutdown voice controls, Math tab merged into Chat |
-| 17 | [Part 17](Part%2017) | 8.0.0 | ✅ **Final:** Voice Match owner setup (words light up as you speak, 3 owners) on the welcome page and in Settings |
+| 17 | [Part 17](Part%2017) | 8.0.0 | Voice Match owner setup (words light up as you speak, 3 owners) on the welcome page and in Settings |
+| 18 | [Part 18](Part%2018) | 9.0.0 | ✅ **Final:** chat as a full AI (pictures with history, viewer, save/share, AI picture draw and edit, files, zips, docx, pdf), light Voice Match for weak phones |
 
 ### ✨ Features
 
